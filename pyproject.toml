@@ -1,0 +1,11 @@
+[project]
+name = "dsmr-p1-se"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "paho-mqtt>=1.6.1",
+    "pyserial>=3.5",
+    "pytest>=7.0",
+]
