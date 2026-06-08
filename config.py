@@ -25,5 +25,10 @@ MQTT_TOPIC_RAW    = os.getenv("MQTT_TOPIC_RAW",    "p1/raw")
 MQTT_TOPIC_STATUS = os.getenv("MQTT_TOPIC_STATUS", "p1/status")
 MQTT_PUBLISH_RAW  = os.getenv("MQTT_PUBLISH_RAW", "false").lower() == "true"
 
+# ── Home Assistant MQTT Discovery ─────────────────────────────────────────────
+HA_DISCOVERY        = os.getenv("HA_DISCOVERY", "true").lower() == "true"
+HA_NODE_ID          = os.getenv("HA_NODE_ID",          "p1_dsmr")
+HA_DISCOVERY_PREFIX = os.getenv("HA_DISCOVERY_PREFIX", "homeassistant")
+
 # ── Logging ────────────────────────────────────────────────────────────────────
 LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO")
